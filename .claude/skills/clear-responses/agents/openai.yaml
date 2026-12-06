@@ -1,0 +1,4 @@
+interface:
+  display_name: "Clear Responses"
+  short_description: "Short, simple bullets with optional extra detail"
+  default_prompt: "Use $clear-responses to explain this in short, plain-language bullets, with optional extra detail only when useful."
