@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product Design Taste"
+  short_description: "Clean product UI with less clutter and consistent patterns"
+  default_prompt: "Use $product-design-taste to design or refine this interface, remove unnecessary clutter, and follow its existing design system."
